@@ -1,3 +1,4 @@
+`
 # Arrow keys in keypad mode
 "\C-[OA": history-search-backward
 "\C-[OB": history-search-forward
@@ -9,5 +10,6 @@
 "\C-[[B": history-search-forward
 "\C-[[C": forward-char
 "\C-[[D": backward-char
+`
 
 Disconnecting from terminal and reconnecting, or simply use bind -f  ~/.inputrc
