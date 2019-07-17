@@ -1,0 +1,5 @@
+create ~/.inputrc
+
+copy paste
+
+Disconnecting from terminal and reconnecting, or simply use bind -f  ~/.inputrc
