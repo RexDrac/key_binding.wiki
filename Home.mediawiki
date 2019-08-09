@@ -1,5 +1,11 @@
+1.Key binding for searching through command line history
+
 create ~/.inputrc
 
 copy paste
 
 Disconnecting from terminal and reconnecting, or simply use bind -f  ~/.inputrc
+
+2.Restore 'New Document' option in nautilus file manager in 18.04
+
+touch ~/Templates/Empty\ Document
